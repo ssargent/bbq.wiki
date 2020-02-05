@@ -1,6 +1,6 @@
 The World’s Most Over Engineered BBQ Thermometer
 
-
+[[images/bbq-app.png]]
 
 So let me tell you a story.  Our story starts on Christmas morning, 2018.  I was hosting, my family had spent the night at my house christmas eve.  Being foodies we were beyond excited for the succulent 8lb prime grade prime rib that we would be cooking that day, outside on the large big green egg on my deck.  
 
