@@ -19,3 +19,5 @@ That was just the start though, eventually I would be able to build in AI to det
 It needed to be run in Kubernetes because I would need the scalability of being able to go out to five thousand nodes.  We take our bbq very seriously.  
 
 In the coming months I would build the thermometer.  Its not done yet, the code is all here to be reviewed but there is more work to be done.  I have gained a lot of insights by looking at the temperature curve of a cook.  Specifically for the rather long cooks - Boston Butt or Brisket.  By graphically analyzing the temperature curve I’m able to spot the stall and to see that sometimes it happens sooner than the 160f that its supposed to.  Accurately detecting this can cut hours off of a cook.  
+
+For a more technical view of what is going on under the covers, take a look at our github repo.  https://github.com/ssargent/bbq 
